@@ -45,16 +45,38 @@ body {
 .brands-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    /* gap: 0 5px; */
     margin-top: 20px;
     margin-bottom: 16px;
 }
 
-.brands-toggle {
+
+   .brands-toggle {
     border: none;
     background: transparent;
-    font-size: 16px;
-    color: #1B1C21;
     display: inline-flex;
-}
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  
+  /* same size for both icons */
+  .toggle-icon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  /* default: show-icon visible, hide-icon hidden */
+  .toggle-icon--hide {
+    display: none;
+  }
+  
+  /* When expanded, hide SHOW icon and show HIDE icon */
+  .brands-toggle.brands-toggle--expanded .toggle-icon--show {
+    display: none;
+  }
+  
+  .brands-toggle.brands-toggle--expanded .toggle-icon--hide {
+    display: inline-block;
+  }
+  
 

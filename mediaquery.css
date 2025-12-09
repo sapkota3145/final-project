@@ -1,0 +1,27 @@
+@media (max-width: 767px) {
+    .brands-grid,
+    .brands-toggle {
+        display: none;
+    }
+
+    }
+    
+
+@media (min-width: 768px) {
+    .swiper {
+        display: none;
+    }
+
+    .brands-grid {
+        display: grid;
+    }
+    
+}
+
+@media (min-width:1120px) {
+    .brands-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    
+}
