@@ -1,0 +1,60 @@
+@font-face {
+    font-family: TT lakes;
+    src: url(font/TT\ Lakes\ Neue\ Trial\ Regular.ttf);
+    font-weight: 400;
+}
+
+* {
+    font-family:TT lakes ;
+    font-size: 16px;
+    color: #7E7E82;
+}
+
+body {
+    margin-left: 20px;
+    background-color: #F8F8F8;
+}
+
+.brand-swiper-wrapper {
+    margin: 40px auto;
+}
+
+.swiper {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+}
+
+.swiper-wrapper {
+    height: 300px;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px; 
+} 
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    /* gap: 0 5px; */
+    margin-top: 20px;
+    margin-bottom: 16px;
+}
+
+.brands-toggle {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    color: #1B1C21;
+    display: inline-flex;
+}
+
