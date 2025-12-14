@@ -1,12 +1,13 @@
 const swiper = new Swiper('.swiper', {
     slidesPerView: "auto",
+    spaceBetween: 16,
     pagination: {
         el: ".swiper-pagination",
         clickable: true,
     },
 });
 
-const cards = document.querySelectorAll('.brand-grid__card');
+const cards = document.querySelectorAll('.brands-grid .brands-grid__inner ');
 const btn = document.getElementById('brands-toggle');
 
 if (cards.length && btn) {
@@ -16,6 +17,7 @@ if (cards.length && btn) {
     const w = window.innerWidth;
     if (w >= 1120) return 8;   // desktop
     if (w >= 768) return 6;    // tablet
+    return cards.length;
   }
 
   function updateView() {
